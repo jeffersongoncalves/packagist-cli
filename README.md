@@ -6,6 +6,9 @@
 
 # packagist-cli
 
+> [!WARNING]
+> **Abandoned.** packagist-cli is replaced by **[packagist-rust](https://github.com/jeffersongoncalves/packagist-rust)**: the same `packagist` command, options and credentials file as one native binary, no PHP needed. Install it with `scoop bucket add packagist-rust https://github.com/jeffersongoncalves/packagist-rust` then `scoop install packagist-rust`, or download it from its [releases](https://github.com/jeffersongoncalves/packagist-rust/releases). Run `composer global remove jeffersongoncalves/packagist-cli` first so the two `packagist` commands don't clash. This repository is archived and gets no more updates.
+
 [![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20A%20Coffee-support-FFDD00?style=flat-square&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/jeffersongoncalves)
 
 A small CLI to publish and manage your Composer packages on [Packagist](https://packagist.org)

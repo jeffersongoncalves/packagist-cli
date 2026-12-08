@@ -4,6 +4,7 @@
     "keywords": ["cli", "packagist", "composer", "publish", "api"],
     "homepage": "https://github.com/jeffersongoncalves/packagist-cli",
     "type": "project",
+    "abandoned": true,
     "license": "MIT",
     "authors": [
         {
